@@ -40,7 +40,7 @@ ok('every code has an English name', shipped.every(n => n && !/^[a-z]{2,3}(-|$)/
 
 const ALL_NAMES = ['English', 'Arabic', 'Catalan', 'Chinese', 'Czech', 'Danish', 'Dutch',
     'Finnish', 'French', 'German', 'Greek', 'Hebrew', 'Hungarian', 'Italian', 'Japanese',
-    'Korean', 'Norwegian', 'Polish', 'Portuguese', 'Romanian', 'Russian', 'Slovak',
+    'Korean', 'Norwegian', 'Polish', 'Portuguese', 'Portuguese (Brazil)', 'Romanian', 'Russian', 'Slovak',
     'Spanish', 'Swedish', 'Turkish', 'Ukrainian', 'Vietnamese'];
 
 console.log('\n── README ─────────────────────────────────────────────────────');
